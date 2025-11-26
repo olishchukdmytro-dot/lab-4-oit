@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Магазин одягу - Головна</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-accent" href="index.html">OLISHCHUKMODA.</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Головна</a></li>
+        <li class="nav-item"><a class="nav-link" href="our_achievements.html">Товари</a></li>
+        <li class="nav-item"><a class="nav-link" href="wardroom.html">Колекції</a></li>
+        <li class="nav-item"><a class="nav-link" href="about_use.html">Про нас</a></li>
+        <li class="nav-item"><a class="nav-link" href="registration.html">Реєстрація</a></li>
+        <li class="nav-item ms-lg-3 d-none d-lg-block">
+          <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#loginModal">Увійти</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<button class="btn btn-accent mobile-signin-btn d-lg-none rounded-circle p-3" data-bs-toggle="modal" data-bs-target="#loginModal">
+  🔑
+</button>
+
+<div class="container mt-4">
+  <div class="row g-4">
+    <div class="col-lg-9">
+      <div class="p-5 mb-4 bg-light rounded-3 shadow-sm" style="background: url('Image/hero.jpg') center/cover no-repeat; color: white; position: relative;">
+        <div style="background: rgba(0,0,0,0.5); position: absolute; top:0; left:0; width:100%; height:100%; border-radius: 12px;"></div>
+        <div class="container-fluid py-5 position-relative">
+          <h1 class="display-5 fw-bold">Колекція Осінь 2025</h1>
+          <p class="col-md-8 fs-4">Стильні вироби для будь-якої погоди.</p>
+          <a class="btn btn-accent btn-lg" href="our_achievements.html">Переглянути</a>
+        </div>
+      </div>
+
+      <h3 class="mb-3">Популярні товари</h3>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col animate-fade-up delay-100">
+          <div class="card product-card h-100">
+            <img src="Image/prod1.jpg" class="card-img-top" alt="Костюм">
+            <div class="card-body">
+              <h5 class="card-title">Чоловічий костюм</h5>
+              <p class="card-text text-muted">Класичний фасон</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-accent">1999 грн</span>
+                <button class="btn btn-sm btn-outline-dark">Купити</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col animate-fade-up delay-200">
+          <div class="card product-card h-100">
+            <img src="Image/prod2.jpg" class="card-img-top" alt="Сукня">
+            <div class="card-body">
+              <h5 class="card-title">Літня сукня</h5>
+              <p class="card-text text-muted">Легка тканина</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-accent">899 грн</span>
+                <button class="btn btn-sm btn-outline-dark">Купити</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col animate-fade-up delay-300">
+          <div class="card product-card h-100">
+            <img src="Image/prod3.jpg" class="card-img-top" alt="Куртка">
+            <div class="card-body">
+              <h5 class="card-title">Куртка утеплена</h5>
+              <p class="card-text text-muted">Водостійка</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="h5 mb-0 text-accent">1499 грн</span>
+                <button class="btn btn-sm btn-outline-dark">Купити</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3">
+      <div class="card p-3 mb-3 border-0 shadow-sm">
+        <h4>Фільтри</h4>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="check1">
+          <label class="form-check-label" for="check1">Чоловікам</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="check2">
+          <label class="form-check-label" for="check2">Жінкам</label>
+        </div>
+      </div>
+      <div class="card p-3 border-0 shadow-sm bg-accent text-white">
+        <h4>Акція</h4>
+        <p>-15% на перше замовлення при реєстрації!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="text-center">
+  <small>© 2025 OLISHCHUKMODA — магазин одягу</small>
+</footer>
+
+<button id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">↑</button>
+
+<div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Вхід в кабінет</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="@gmail.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Пароль</label>
+            <input type="password" class="form-control">
+          </div>
+          <button type="submit" class="btn btn-accent w-100">Увійти</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Логіка появи кнопки Scroll Top
+  window.onscroll = function() {
+    let btn = document.getElementById("scrollTopBtn");
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+</script>
+</body>
+</html>
+  
+  
